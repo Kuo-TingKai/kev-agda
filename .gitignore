@@ -1,0 +1,4 @@
+# Agda interface files
+*.agdai
+# macOS
+.DS_Store
